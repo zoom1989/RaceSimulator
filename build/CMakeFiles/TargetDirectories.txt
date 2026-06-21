@@ -1,0 +1,6 @@
+E:/C++/Проект Нетология/RaceSimulator_New/build/CMakeFiles/ALL_BUILD.dir
+E:/C++/Проект Нетология/RaceSimulator_New/build/CMakeFiles/ZERO_CHECK.dir
+E:/C++/Проект Нетология/RaceSimulator_New/build/RaceLib/CMakeFiles/RaceLib.dir
+E:/C++/Проект Нетология/RaceSimulator_New/build/RaceLib/CMakeFiles/ALL_BUILD.dir
+E:/C++/Проект Нетология/RaceSimulator_New/build/RaceApp/CMakeFiles/RaceApp.dir
+E:/C++/Проект Нетология/RaceSimulator_New/build/RaceApp/CMakeFiles/ALL_BUILD.dir

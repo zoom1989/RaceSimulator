@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"E:/C++/\u041f\u0440\u043e\u0435\u043a\u0442 \u041d\u0435\u0442\u043e\u043b\u043e\u0433\u0438\u044f/RaceSimulator_New/build/cmake_install.cmake",
+		"E:/C++/\u041f\u0440\u043e\u0435\u043a\u0442 \u041d\u0435\u0442\u043e\u043b\u043e\u0433\u0438\u044f/RaceSimulator_New/build/RaceLib/cmake_install.cmake",
+		"E:/C++/\u041f\u0440\u043e\u0435\u043a\u0442 \u041d\u0435\u0442\u043e\u043b\u043e\u0433\u0438\u044f/RaceSimulator_New/build/RaceApp/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
