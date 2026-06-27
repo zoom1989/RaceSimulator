@@ -33,9 +33,47 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\Camel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\CamelFast.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\Centaur.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\Boots.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\MagicCarpet.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\Eagle.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\Broom.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\GroundVehicle.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\AirVehicle.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\Vehicle.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\RaceManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
     <CustomBuild Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\CMakeLists.txt" />
   </ItemGroup>
   <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{2F6A50B9-8AD8-36F5-8C6E-DA863EFAD8CC}</UniqueIdentifier>
+    </Filter>
     <Filter Include="Source Files">
       <UniqueIdentifier>{EEC1B174-89DD-3024-9A0F-880123C6F77F}</UniqueIdentifier>
     </Filter>

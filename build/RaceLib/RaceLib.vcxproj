@@ -59,25 +59,25 @@
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup>
     <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">E:\C++\Проект Нетология\RaceSimulator_New\build\bin\Debug\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">E:\C++\Проект Нетология\RaceSimulator_New\build\RaceLib\Debug\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">RaceLib.dir\Debug\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">RaceLib</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.dll</TargetExt>
     <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
     <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">E:\C++\Проект Нетология\RaceSimulator_New\build\bin\Release\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">E:\C++\Проект Нетология\RaceSimulator_New\build\RaceLib\Release\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">RaceLib.dir\Release\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">RaceLib</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.dll</TargetExt>
     <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
     <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">E:\C++\Проект Нетология\RaceSimulator_New\build\bin\MinSizeRel\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">E:\C++\Проект Нетология\RaceSimulator_New\build\RaceLib\MinSizeRel\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">RaceLib.dir\MinSizeRel\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">RaceLib</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.dll</TargetExt>
     <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
     <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">E:\C++\Проект Нетология\RaceSimulator_New\build\bin\RelWithDebInfo\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">E:\C++\Проект Нетология\RaceSimulator_New\build\RaceLib\RelWithDebInfo\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">RaceLib.dir\RelWithDebInfo\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">RaceLib</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.dll</TargetExt>
@@ -131,9 +131,9 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
       <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
-      <ImportLibrary>E:/C++/Проект Нетология/RaceSimulator_New/build/lib/Debug/RaceLib.lib</ImportLibrary>
+      <ImportLibrary>E:/C++/Проект Нетология/RaceSimulator_New/build/RaceLib/Debug/RaceLib.lib</ImportLibrary>
       <LinkErrorReporting></LinkErrorReporting>
-      <ProgramDataBaseFile>E:/C++/Проект Нетология/RaceSimulator_New/build/bin/Debug/RaceLib.pdb</ProgramDataBaseFile>
+      <ProgramDataBaseFile>E:/C++/Проект Нетология/RaceSimulator_New/build/RaceLib/Debug/RaceLib.pdb</ProgramDataBaseFile>
       <RandomizedBaseAddress></RandomizedBaseAddress>
       <SubSystem>Console</SubSystem>
     </Link>
@@ -188,9 +188,9 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
       <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
-      <ImportLibrary>E:/C++/Проект Нетология/RaceSimulator_New/build/lib/Release/RaceLib.lib</ImportLibrary>
+      <ImportLibrary>E:/C++/Проект Нетология/RaceSimulator_New/build/RaceLib/Release/RaceLib.lib</ImportLibrary>
       <LinkErrorReporting></LinkErrorReporting>
-      <ProgramDataBaseFile>E:/C++/Проект Нетология/RaceSimulator_New/build/bin/Release/RaceLib.pdb</ProgramDataBaseFile>
+      <ProgramDataBaseFile>E:/C++/Проект Нетология/RaceSimulator_New/build/RaceLib/Release/RaceLib.pdb</ProgramDataBaseFile>
       <RandomizedBaseAddress></RandomizedBaseAddress>
       <SubSystem>Console</SubSystem>
     </Link>
@@ -245,9 +245,9 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
       <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
-      <ImportLibrary>E:/C++/Проект Нетология/RaceSimulator_New/build/lib/MinSizeRel/RaceLib.lib</ImportLibrary>
+      <ImportLibrary>E:/C++/Проект Нетология/RaceSimulator_New/build/RaceLib/MinSizeRel/RaceLib.lib</ImportLibrary>
       <LinkErrorReporting></LinkErrorReporting>
-      <ProgramDataBaseFile>E:/C++/Проект Нетология/RaceSimulator_New/build/bin/MinSizeRel/RaceLib.pdb</ProgramDataBaseFile>
+      <ProgramDataBaseFile>E:/C++/Проект Нетология/RaceSimulator_New/build/RaceLib/MinSizeRel/RaceLib.pdb</ProgramDataBaseFile>
       <RandomizedBaseAddress></RandomizedBaseAddress>
       <SubSystem>Console</SubSystem>
     </Link>
@@ -301,9 +301,9 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
       <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
-      <ImportLibrary>E:/C++/Проект Нетология/RaceSimulator_New/build/lib/RelWithDebInfo/RaceLib.lib</ImportLibrary>
+      <ImportLibrary>E:/C++/Проект Нетология/RaceSimulator_New/build/RaceLib/RelWithDebInfo/RaceLib.lib</ImportLibrary>
       <LinkErrorReporting></LinkErrorReporting>
-      <ProgramDataBaseFile>E:/C++/Проект Нетология/RaceSimulator_New/build/bin/RelWithDebInfo/RaceLib.pdb</ProgramDataBaseFile>
+      <ProgramDataBaseFile>E:/C++/Проект Нетология/RaceSimulator_New/build/RaceLib/RelWithDebInfo/RaceLib.pdb</ProgramDataBaseFile>
       <RandomizedBaseAddress></RandomizedBaseAddress>
       <SubSystem>Console</SubSystem>
     </Link>
@@ -379,6 +379,17 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     <ClCompile Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\src\vehicles\GroundVehicle.cpp" />
     <ClCompile Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\src\vehicles\AirVehicle.cpp" />
     <ClCompile Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\src\RaceManager.cpp" />
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\Camel.h" />
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\CamelFast.h" />
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\Centaur.h" />
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\Boots.h" />
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\MagicCarpet.h" />
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\Eagle.h" />
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\Broom.h" />
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\GroundVehicle.h" />
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\AirVehicle.h" />
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\vehicles\Vehicle.h" />
+    <ClInclude Include="E:\C++\Проект Нетология\RaceSimulator_New\RaceLib\include\RaceManager.h" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>

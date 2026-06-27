@@ -75,7 +75,7 @@ events:
       The output was:
       0
       ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.6.3+84d3e95b4 ╨┤╨╗╤П .NET Framework
-      ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 21.06.2026 22:56:55.
+      ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 27.06.2026 17:16:32.
       
       ╨Я╤А╨╛╨╡╨║╤В "E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\4.3.4\\CompilerIdC\\CompilerIdC.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
       PrepareForBuild:
@@ -104,7 +104,7 @@ events:
           ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
           ╨Ю╤И╨╕╨▒╨╛╨║: 0
       
-      ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.54
+      ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.50
       
       
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
@@ -659,7 +659,7 @@ events:
       The output was:
       0
       ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.6.3+84d3e95b4 ╨┤╨╗╤П .NET Framework
-      ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 21.06.2026 22:56:56.
+      ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 27.06.2026 17:16:32.
       
       ╨Я╤А╨╛╨╡╨║╤В "E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\4.3.4\\CompilerIdCXX\\CompilerIdCXX.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
       PrepareForBuild:
@@ -688,7 +688,7 @@ events:
           ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
           ╨Ю╤И╨╕╨▒╨╛╨║: 0
       
-      ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.50
+      ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.48
       
       
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
@@ -1026,8 +1026,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "E:/C++/\u041f\u0440\u043e\u0435\u043a\u0442 \u041d\u0435\u0442\u043e\u043b\u043e\u0433\u0438\u044f/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-dojoiv"
-      binary: "E:/C++/\u041f\u0440\u043e\u0435\u043a\u0442 \u041d\u0435\u0442\u043e\u043b\u043e\u0433\u0438\u044f/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-dojoiv"
+      source: "E:/C++/\u041f\u0440\u043e\u0435\u043a\u0442 \u041d\u0435\u0442\u043e\u043b\u043e\u0433\u0438\u044f/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-0pravc"
+      binary: "E:/C++/\u041f\u0440\u043e\u0435\u043a\u0442 \u041d\u0435\u0442\u043e\u043b\u043e\u0433\u0438\u044f/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-0pravc"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
@@ -1037,39 +1037,39 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'E:/C++/Проект Нетология/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-dojoiv'
+        Change Dir: 'E:/C++/Проект Нетология/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-0pravc'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_c3397.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_092bf.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
         ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.6.3+84d3e95b4 ╨┤╨╗╤П .NET Framework
-        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 21.06.2026 22:56:56.
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 27.06.2026 17:16:33.
         
-        ╨Я╤А╨╛╨╡╨║╤В "E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-dojoiv\\cmTC_c3397.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        ╨Я╤А╨╛╨╡╨║╤В "E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0pravc\\cmTC_092bf.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         PrepareForBuild:
           ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-dojoiv\\Debug\\".
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_c3397.dir\\Debug\\cmTC_c3397.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0pravc\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_092bf.dir\\Debug\\cmTC_092bf.tlog\\".
         InitializeBuildStatus:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_c3397.dir\\Debug\\cmTC_c3397.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_c3397.dir\\Debug\\cmTC_c3397.tlog\\unsuccessfulbuild".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_092bf.dir\\Debug\\cmTC_092bf.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_092bf.dir\\Debug\\cmTC_092bf.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_c3397.dir\\Debug\\\\" /Fd"cmTC_c3397.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_092bf.dir\\Debug\\\\" /Fd"cmTC_092bf.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36244 for x64
           (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
-          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_c3397.dir\\Debug\\\\" /Fd"cmTC_c3397.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_092bf.dir\\Debug\\\\" /Fd"cmTC_092bf.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
           CMakeCCompilerABI.c
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-dojoiv\\Debug\\cmTC_c3397.exe" /INCREMENTAL /ILK:"cmTC_c3397.dir\\Debug\\cmTC_c3397.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:/C++/╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-dojoiv/Debug/cmTC_c3397.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"E:/C++/╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-dojoiv/Debug/cmTC_c3397.lib" /MACHINE:X64  /machine:x64 cmTC_c3397.dir\\Debug\\CMakeCCompilerABI.obj
-          cmTC_c3397.vcxproj -> E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-dojoiv\\Debug\\cmTC_c3397.exe
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0pravc\\Debug\\cmTC_092bf.exe" /INCREMENTAL /ILK:"cmTC_092bf.dir\\Debug\\cmTC_092bf.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:/C++/╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-0pravc/Debug/cmTC_092bf.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"E:/C++/╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-0pravc/Debug/cmTC_092bf.lib" /MACHINE:X64  /machine:x64 cmTC_092bf.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_092bf.vcxproj -> E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0pravc\\Debug\\cmTC_092bf.exe
         FinalizeBuildStatus:
-          ╨д╨░╨╣╨╗ "cmTC_c3397.dir\\Debug\\cmTC_c3397.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_c3397.dir\\Debug\\cmTC_c3397.tlog\\cmTC_c3397.lastbuildstate".
-        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-dojoiv\\cmTC_c3397.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+          ╨д╨░╨╣╨╗ "cmTC_092bf.dir\\Debug\\cmTC_092bf.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_092bf.dir\\Debug\\cmTC_092bf.tlog\\cmTC_092bf.lastbuildstate".
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0pravc\\cmTC_092bf.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         
         ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
             ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
             ╨Ю╤И╨╕╨▒╨╛╨║: 0
         
-        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.47
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.48
         
       exitCode: 0
   -
@@ -1109,8 +1109,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "E:/C++/\u041f\u0440\u043e\u0435\u043a\u0442 \u041d\u0435\u0442\u043e\u043b\u043e\u0433\u0438\u044f/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-hovq5k"
-      binary: "E:/C++/\u041f\u0440\u043e\u0435\u043a\u0442 \u041d\u0435\u0442\u043e\u043b\u043e\u0433\u0438\u044f/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-hovq5k"
+      source: "E:/C++/\u041f\u0440\u043e\u0435\u043a\u0442 \u041d\u0435\u0442\u043e\u043b\u043e\u0433\u0438\u044f/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-szs289"
+      binary: "E:/C++/\u041f\u0440\u043e\u0435\u043a\u0442 \u041d\u0435\u0442\u043e\u043b\u043e\u0433\u0438\u044f/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-szs289"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
@@ -1121,39 +1121,39 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'E:/C++/Проект Нетология/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-hovq5k'
+        Change Dir: 'E:/C++/Проект Нетология/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-szs289'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_02c78.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_2b2c6.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
         ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.6.3+84d3e95b4 ╨┤╨╗╤П .NET Framework
-        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 21.06.2026 22:56:57.
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 27.06.2026 17:16:34.
         
-        ╨Я╤А╨╛╨╡╨║╤В "E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hovq5k\\cmTC_02c78.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        ╨Я╤А╨╛╨╡╨║╤В "E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-szs289\\cmTC_2b2c6.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         PrepareForBuild:
           ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hovq5k\\Debug\\".
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_02c78.dir\\Debug\\cmTC_02c78.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-szs289\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_2b2c6.dir\\Debug\\cmTC_2b2c6.tlog\\".
         InitializeBuildStatus:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_02c78.dir\\Debug\\cmTC_02c78.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_02c78.dir\\Debug\\cmTC_02c78.tlog\\unsuccessfulbuild".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_2b2c6.dir\\Debug\\cmTC_2b2c6.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_2b2c6.dir\\Debug\\cmTC_2b2c6.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_02c78.dir\\Debug\\\\" /Fd"cmTC_02c78.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_2b2c6.dir\\Debug\\\\" /Fd"cmTC_2b2c6.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36244 for x64
           (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
-          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_02c78.dir\\Debug\\\\" /Fd"cmTC_02c78.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_2b2c6.dir\\Debug\\\\" /Fd"cmTC_2b2c6.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
           CMakeCXXCompilerABI.cpp
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hovq5k\\Debug\\cmTC_02c78.exe" /INCREMENTAL /ILK:"cmTC_02c78.dir\\Debug\\cmTC_02c78.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:/C++/╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-hovq5k/Debug/cmTC_02c78.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"E:/C++/╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-hovq5k/Debug/cmTC_02c78.lib" /MACHINE:X64  /machine:x64 cmTC_02c78.dir\\Debug\\CMakeCXXCompilerABI.obj
-          cmTC_02c78.vcxproj -> E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hovq5k\\Debug\\cmTC_02c78.exe
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-szs289\\Debug\\cmTC_2b2c6.exe" /INCREMENTAL /ILK:"cmTC_2b2c6.dir\\Debug\\cmTC_2b2c6.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:/C++/╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-szs289/Debug/cmTC_2b2c6.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"E:/C++/╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П/RaceSimulator_New/build/CMakeFiles/CMakeScratch/TryCompile-szs289/Debug/cmTC_2b2c6.lib" /MACHINE:X64  /machine:x64 cmTC_2b2c6.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_2b2c6.vcxproj -> E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-szs289\\Debug\\cmTC_2b2c6.exe
         FinalizeBuildStatus:
-          ╨д╨░╨╣╨╗ "cmTC_02c78.dir\\Debug\\cmTC_02c78.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_02c78.dir\\Debug\\cmTC_02c78.tlog\\cmTC_02c78.lastbuildstate".
-        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hovq5k\\cmTC_02c78.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+          ╨д╨░╨╣╨╗ "cmTC_2b2c6.dir\\Debug\\cmTC_2b2c6.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_2b2c6.dir\\Debug\\cmTC_2b2c6.tlog\\cmTC_2b2c6.lastbuildstate".
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "E:\\C++\\╨Я╤А╨╛╨╡╨║╤В ╨Э╨╡╤В╨╛╨╗╨╛╨│╨╕╤П\\RaceSimulator_New\\build\\CMakeFiles\\CMakeScratch\\TryCompile-szs289\\cmTC_2b2c6.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         
         ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
             ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
             ╨Ю╤И╨╕╨▒╨╛╨║: 0
         
-        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.50
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.51
         
       exitCode: 0
   -

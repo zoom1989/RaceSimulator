@@ -1,7 +1,6 @@
 #include "RaceManager.h"
 #include <algorithm>
 #include <stdexcept>
-
 RaceManager::RaceManager(RaceType type, double distance)
     : type(type), distance(distance) {}
 
